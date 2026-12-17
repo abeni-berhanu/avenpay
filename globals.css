@@ -20,12 +20,17 @@
   --danger: #F87171;        /* delete / warnings */
 
   /* Balance card (first card on the dashboard) */
-  --bal-1: #047857;
-  --bal-2: #0A8672;
-  --bal-ln: rgba(255, 255, 255, .18);
+  --bal-1: #0C504D;
+  --bal-2: #083A38;
+  --bal-ln: rgba(255, 255, 255, .12);
   --bal-tx: #FFFFFF;
   --bal-mu: rgba(255, 255, 255, .9);
   --bal-ic: rgba(255, 255, 255, .18);
+
+  /* Dashboard top bar and quick send */
+  --invite-bg: #FFFFFF;     /* Invite button background */
+  --invite-tx: #0A1A33;     /* Invite button text */
+  --qs-bg: #0F1A2E;         /* quick send circles (a bit brighter than --bg) */
 
   /* Virtual card stack: back, middle, front */
   --stack-a1: #0B6B54;
@@ -52,9 +57,9 @@
 
 
   /* Spacing */
-  --gap: 22px;              /* space between sections */
+  --gap: 28px;              /* space between sections */
   --pad-x: 22px;            /* left and right screen padding */
-  --row-py: 14px;           /* list row top and bottom padding */
+  --row-py: 15px;           /* list row top and bottom padding */
 
   color-scheme: dark;
 }
@@ -66,6 +71,9 @@
   --tx: #0A1A33;
   --mu: #53627A;
   --ac: #047857;
+  --invite-bg: #0A1A33;
+  --invite-tx: #FFFFFF;
+  --qs-bg: #E4E9F1;
   color-scheme: light;
 }
 
@@ -105,6 +113,12 @@ button.row{width:100%;background:none;border:0;font:inherit;color:inherit;text-a
 .add{height:36px;padding:0 14px;border-radius:12px;background:var(--bt);color:var(--on-bt);font-size:13px;font-weight:600;display:flex;align-items:center;text-decoration:none}
 .btn{height:52px;border-radius:25px;background:var(--bt);color:var(--on-bt);font-size:15px;font-weight:600;display:flex;align-items:center;justify-content:center;text-decoration:none}
 
+.topbar{display:flex;align-items:center;justify-content:space-between;min-height:44px}
+.topbar-right{display:flex;align-items:center;gap:6px}
+.invite{height:34px;padding:0 16px;border-radius:17px;background:var(--invite-bg);color:var(--invite-tx);font:600 13px Inter,system-ui,sans-serif;border:0;cursor:pointer}
+.iconbtn{width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:none;border:0;color:var(--tx);cursor:pointer;padding:0}
+.qs{width:56px;height:56px;font-size:15px;background:var(--qs-bg);border:1px solid var(--ln)}
+.qs-item{display:flex;flex-direction:column;align-items:center;gap:8px;width:72px}
 .coin{width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--on-bt);flex:none}
 .chip{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 12px;border-radius:16px;background:var(--cd);border:1px solid var(--ln);color:var(--ac);font-size:13px;font-weight:600;text-decoration:none}
 
