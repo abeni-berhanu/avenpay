@@ -6,7 +6,7 @@ export default function Document() {
   return (
     <Html lang="en" data-theme="dark">
       <Head>
-        <meta name="theme-color" content="#070C18" />
+        <meta name="theme-color" content="#03060D" />
         <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230A1A33'/%3E%3Cpath d='M20 80V48a30 30 0 0 1 60 0v32' stroke='%23108981' stroke-width='14' fill='none'/%3E%3C/svg%3E" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />

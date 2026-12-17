@@ -5,11 +5,11 @@ export default function Cards() {
   return (
     <TabScreen title="Virtual cards" active="card">
     <div style={{position:"relative",height:"270px",marginTop:"4px"}}>
-      <div style={{position:"absolute",top:"0px",left:"28px",right:"28px",height:"190px",borderRadius:"20px",background:"linear-gradient(135deg,#0B6B54,#064E3B)",border:"1px solid rgba(255,255,255,.14)",zIndex:"1",padding:"18px",color:"#fff",overflow:"hidden"}}>
+      <div style={{position:"absolute",top:"0px",left:"28px",right:"28px",height:"190px",borderRadius:"20px",background:"linear-gradient(135deg,var(--stack-a1),var(--stack-a2))",border:"1px solid var(--stack-border)",zIndex:"1",padding:"18px",color:"#fff",overflow:"hidden"}}>
       </div>
-      <div style={{position:"absolute",top:"34px",left:"14px",right:"14px",height:"190px",borderRadius:"20px",background:"linear-gradient(135deg,#1B3A6B,#10224A)",border:"1px solid rgba(255,255,255,.14)",zIndex:"2",padding:"18px",color:"#fff",overflow:"hidden"}}>
+      <div style={{position:"absolute",top:"34px",left:"14px",right:"14px",height:"190px",borderRadius:"20px",background:"linear-gradient(135deg,var(--stack-b1),var(--stack-b2))",border:"1px solid var(--stack-border)",zIndex:"2",padding:"18px",color:"#fff",overflow:"hidden"}}>
       </div>
-      <div style={{position:"absolute",top:"76px",left:"0px",right:"0px",height:"190px",borderRadius:"20px",background:"linear-gradient(135deg,#243B66,#0F1B34)",border:"1px solid rgba(255,255,255,.14)",zIndex:"3",padding:"18px",color:"#fff",overflow:"hidden"}}>
+      <div style={{position:"absolute",top:"76px",left:"0px",right:"0px",height:"190px",borderRadius:"20px",background:"linear-gradient(135deg,var(--stack-c1),var(--stack-c2))",border:"1px solid var(--stack-border)",zIndex:"3",padding:"18px",color:"#fff",overflow:"hidden"}}>
         <svg width="190" height="190" viewBox="0 0 100 100" fill="none" style={{position:"absolute",right:"-30px",top:"-6px",opacity:".09"}} aria-hidden="true">
           <path d="M4.5 99V45.5a45.5 45.5 0 0 1 91 0V99L82 92V45.5a32 32 0 0 0-64 0V92z" fill="#fff" />
           <path d="M27 87.5V46a22.9 22.9 0 0 1 45.8 0v41.3L61.3 81V46a11.3 11.3 0 0 0-22.6 0v35.7z" fill="#fff" />
@@ -19,19 +19,19 @@ export default function Cards() {
           <div style={{display:"flex",justifyContent:"space-between",alignItems:"center"}}>
             <span style={{display:"flex",alignItems:"center",gap:"6px"}}>
               <svg width="22" height="22" viewBox="0 0 100 100" fill="none" style={{}} aria-hidden="true">
-                <path d="M4.5 99V45.5a45.5 45.5 0 0 1 91 0V99L82 92V45.5a32 32 0 0 0-64 0V92z" fill="#108981" />
+                <path d="M4.5 99V45.5a45.5 45.5 0 0 1 91 0V99L82 92V45.5a32 32 0 0 0-64 0V92z" fill="var(--brand)" />
                 <path d="M27 87.5V46a22.9 22.9 0 0 1 45.8 0v41.3L61.3 81V46a11.3 11.3 0 0 0-22.6 0v35.7z" fill="#fff" />
-                <path d="M38.7 66 49.5 63V75L44 80l-5.3 1z" fill="#108981" />
+                <path d="M38.7 66 49.5 63V75L44 80l-5.3 1z" fill="var(--brand)" />
               </svg>
               <span className="sora" style={{fontWeight:"700",fontSize:"16px"}}>AvenPay</span>
             </span>
-            <span style={{width:"40px",height:"22px",borderRadius:"11px",background:"#5A6577",position:"relative"}}>
+            <span style={{width:"40px",height:"22px",borderRadius:"11px",background:"var(--stack-toggle)",position:"relative"}}>
               <span style={{position:"absolute",right:"3px",top:"3px",width:"16px",height:"16px",borderRadius:"50%",background:"#fff"}}>
               </span>
             </span>
           </div>
           <div className="sora" style={{fontSize:"21px",letterSpacing:".06em"}}>7812 2139 0823 4482</div>
-          <div style={{display:"flex",justifyContent:"space-between",fontSize:"12px",color:"#C5D2E6"}}>
+          <div style={{display:"flex",justifyContent:"space-between",fontSize:"12px",color:"var(--stack-mu)"}}>
             <span>Valid thru<br />
               <b style={{color:"#fff"}}>03/28</b>
             </span>

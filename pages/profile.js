@@ -128,13 +128,13 @@ export default function Profile() {
         <span className="ch">›</span>
       </Link>
       <Link className="row" href="/profile">
-        <span style={{color:"#F87171"}}>
+        <span style={{color:"var(--danger)"}}>
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
             <path d="M12 3 2.5 20h19zM12 10v4.5M12 17.5v.1" />
           </svg>
         </span>
         <div className="g">
-          <div className="t" style={{color:"#F87171"}}>Delete account</div>
+          <div className="t" style={{color:"var(--danger)"}}>Delete account</div>
           <div className="mu">Permanently delete your account</div>
         </div>
         <span className="ch">›</span>

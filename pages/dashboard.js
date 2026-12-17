@@ -26,15 +26,15 @@ export default function Dashboard() {
         </span>
       </div>
     </div>
-<div className="card" style={{padding:"18px",display:"flex",flexDirection:"column",gap:"18px",position:"relative",overflow:"hidden"}}>
+<div className="card balance" style={{padding:"22px",display:"flex",flexDirection:"column",gap:"22px",position:"relative",overflow:"hidden"}}>
       <svg width="170" height="170" viewBox="0 0 100 100" fill="none" style={{position:"absolute",right:"-24px",top:"8px",opacity:".07"}} aria-hidden="true">
-        <path d="M4.5 99V45.5a45.5 45.5 0 0 1 91 0V99L82 92V45.5a32 32 0 0 0-64 0V92z" fill="var(--tx)" />
-        <path d="M27 87.5V46a22.9 22.9 0 0 1 45.8 0v41.3L61.3 81V46a11.3 11.3 0 0 0-22.6 0v35.7z" fill="var(--tx)" />
-        <path d="M38.7 66 49.5 63V75L44 80l-5.3 1z" fill="var(--tx)" />
+        <path d="M4.5 99V45.5a45.5 45.5 0 0 1 91 0V99L82 92V45.5a32 32 0 0 0-64 0V92z" fill="var(--bal-tx)" />
+        <path d="M27 87.5V46a22.9 22.9 0 0 1 45.8 0v41.3L61.3 81V46a11.3 11.3 0 0 0-22.6 0v35.7z" fill="var(--bal-tx)" />
+        <path d="M38.7 66 49.5 63V75L44 80l-5.3 1z" fill="var(--bal-tx)" />
       </svg>
       <div>
         <div className="mu">Your Balance (ETB)</div>
-        <div className="sora" style={{fontSize:"30px",fontWeight:"700",marginTop:"4px"}}>128,450.00 <span style={{fontSize:"15px",color:"var(--mu)"}}>ETB</span>
+        <div className="sora" style={{fontSize:"26px",fontWeight:"700",marginTop:"4px"}}>128,450.00 <span style={{fontSize:"13px",color:"var(--bal-mu)"}}>ETB</span>
         </div>
       </div>
 <div style={{display:"grid",gridTemplateColumns:"repeat(4,minmax(0,1fr))",gap:"8px",textAlign:"center"}}>
@@ -74,24 +74,28 @@ export default function Dashboard() {
         </Link>
       </div>
     </div>
-<Link className="card" style={{height:"46px",display:"flex",alignItems:"center",justifyContent:"center",gap:"8px",color:"var(--ac)",fontSize:"13px",fontWeight:"600",textDecoration:"none"}} href="/dashboard">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-        <path d="M4 8h14l-3-3M20 16H6l3 3" />
-      </svg>Check Our Rates</Link>
-<p className="lb">My Wallets</p>
-    <div style={{display:"grid",gridTemplateColumns:"repeat(2,minmax(0,1fr))",gap:"12px",marginTop:"-6px"}}>
-      <div className="card" style={{padding:"12px 14px"}}>
-        <div style={{display:"flex",alignItems:"center",gap:"6px"}}>
-          <span style={{width:"14px",height:"14px",borderRadius:"50%",background:"#2F5BEA"}}>
+<div style={{display:"flex",alignItems:"center",justifyContent:"space-between"}}>
+      <p className="lb">My Wallets</p>
+      <Link className="chip" href="/dashboard" aria-label="Exchange currencies">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+          <path d="M4 8h14l-3-3M20 16H6l3 3" />
+        </svg>Exchange</Link>
+    </div>
+    <div style={{display:"grid",gridTemplateColumns:"repeat(2,minmax(0,1fr))",gap:"14px",marginTop:"-6px"}}>
+      <div className="card" style={{padding:"16px"}}>
+        <div style={{display:"flex",alignItems:"center",gap:"10px"}}>
+          <span className="coin" style={{background:"var(--eur)"}}>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 10h12M4 14h9M19 6a7.7 7.7 0 0 0-5.2-2A7.9 7.9 0 0 0 6 12c0 4.4 3.5 8 7.8 8 2 0 3.8-.8 5.2-2" /></svg>
           </span>
           <span className="mu">EUR</span>
         </div>
         <div className="t" style={{marginTop:"8px",fontSize:"17px"}}>€1,240.50 <span className="mu">EUR</span>
         </div>
       </div>
-      <div className="card" style={{padding:"12px 14px"}}>
-        <div style={{display:"flex",alignItems:"center",gap:"6px"}}>
-          <span style={{width:"14px",height:"14px",borderRadius:"50%",background:"#D64545"}}>
+      <div className="card" style={{padding:"16px"}}>
+        <div style={{display:"flex",alignItems:"center",gap:"10px"}}>
+          <span className="coin" style={{background:"var(--usd)"}}>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" /></svg>
           </span>
           <span className="mu">USD</span>
         </div>
@@ -100,7 +104,7 @@ export default function Dashboard() {
       </div>
     </div>
 <p className="lb">Quick Send</p>
-    <div style={{display:"flex",justifyContent:"space-between",marginTop:"-6px"}}>
+    <div style={{display:"flex",justifyContent:"flex-start",gap:"16px",marginTop:"-6px"}}>
       <div style={{display:"flex",flexDirection:"column",alignItems:"center",gap:"6px",width:"64px"}}>
         <div className="av">AB</div>
         <span className="mu">Abenezer B.</span>

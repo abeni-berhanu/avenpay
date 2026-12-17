@@ -18,7 +18,7 @@ export default function Recipients() {
     <p className="lb" style={{color:"var(--mu)"}}>All</p>
     <div style={{marginTop:"-8px"}}>
       <Link className="row" style={{minHeight:"68px",padding:"10px 4px"}} href="/send">
-        <div className="av" style={{width:"44px",height:"44px"}}>AB<span className="bd" style={{background:"#1F9D55"}}>
+        <div className="av" style={{width:"44px",height:"44px"}}>AB<span className="bd" style={{background:"var(--badge-telebirr)"}}>
           </span>
         </div>
         <div className="g">
@@ -28,7 +28,7 @@ export default function Recipients() {
         <span className="ch">›</span>
       </Link>
       <Link className="row" style={{minHeight:"68px",padding:"10px 4px"}} href="/send">
-        <div className="av" style={{width:"44px",height:"44px"}}>AB<span className="bd" style={{background:"#6B4EE6"}}>
+        <div className="av" style={{width:"44px",height:"44px"}}>AB<span className="bd" style={{background:"var(--badge-cbe)"}}>
           </span>
         </div>
         <div className="g">
@@ -38,7 +38,7 @@ export default function Recipients() {
         <span className="ch">›</span>
       </Link>
       <Link className="row" style={{minHeight:"68px",padding:"10px 4px"}} href="/send">
-        <div className="av" style={{width:"44px",height:"44px"}}>LM<span className="bd" style={{background:"#D64545"}}>
+        <div className="av" style={{width:"44px",height:"44px"}}>LM<span className="bd" style={{background:"var(--badge-intl)"}}>
           </span>
         </div>
         <div className="g">

@@ -12,7 +12,7 @@ export default function Splash() {
   return (
     <div className="splash">
       <Head><title>AvenPay</title></Head>
-      <Mark size={104} outer="#108981" inner="#fff" />
+      <Mark size={104} outer="var(--brand)" inner="#fff" />
       <div className="sora wm">Aven<span>Pay</span></div>
       <div className="tag">Your money. Across borders.</div>
       <div className="track"><div className="bar" /></div>
